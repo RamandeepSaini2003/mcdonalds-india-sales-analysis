@@ -77,7 +77,7 @@ mcdonalds-india-sales-analysis/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/mcdonalds-india-sales-analysis.git
+git clone https://github.com/RamandeepSaini2003/mcdonalds-india-sales-analysis.git
 cd mcdonalds-india-sales-analysis
 ```
 
